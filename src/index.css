@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-io-blue: #3b82f6;
+  --color-io-red: #ef4444;
+  --color-io-yellow: #f59e0b;
+  --color-io-green: #10b981;
+
+  --color-obsidian-950: #060a13;
+  --color-obsidian-900: #0b1120;
+  --color-obsidian-850: #0f172a;
+  --color-obsidian-800: #141f38;
+  --color-obsidian-700: #1e2d4d;
+  --color-obsidian-border: #1e2d4a;
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+    background-color: #060a13;
+    color: #e2e8f0;
+  }
+}
+
+@layer utilities {
+  .gradient-io {
+    background: linear-gradient(90deg, #2563eb, #3b82f6, #0ea5e9, #6366f1);
+  }
+  .text-gradient-io {
+    background: linear-gradient(90deg, #3b82f6, #0ea5e9, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

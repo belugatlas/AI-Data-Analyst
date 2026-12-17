@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my AI Data Analyst</title>
+    <meta name="description" content="AI Data Analyst delivers interactive data analytics and insights. Upload CSVs, ask a question, and let Gemini Managed Agents autonomously analyze it." />
+    <meta property="og:title" content="my AI Data Analyst" />
+    <meta property="og:description" content="AI Data Analyst delivers interactive data analytics and insights. Upload CSVs, ask a question, and let Gemini Managed Agents autonomously analyze it." />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('app_theme_mode');
+          if (savedTheme === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+          var savedLang = localStorage.getItem('app_eu_locale');
+          if (savedLang) {
+            document.documentElement.setAttribute('lang', savedLang);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script async defer src="https://apis.google.com/js/api.js"></script>
+    <script async defer src="https://accounts.google.com/gsi/client"></script>
+  </head>
+  <body class="bg-[#f4f6fa] text-slate-900 dark:bg-[#060a13] dark:text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
